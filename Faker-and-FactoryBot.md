@@ -1,4 +1,4 @@
-### FactoryBot Help
+### Faker and FactoryBot Help
 ```rb
 # Use this in all your tests to make testing easier
 
