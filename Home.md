@@ -3,3 +3,8 @@
 Use links below to visit specific pages
 
 [FactoryBot and Faker](https://github.com/redferret/little-esty-shop/wiki/Faker-and-FactoryBot)
+
+Test that an element exists on the page
+```rb
+expect { find('#navbarNav') }.to_not raise_error
+```
