@@ -8,3 +8,5 @@ Test that an element exists on the page
 ```rb
 expect { find('#navbarNav') }.to_not raise_error
 ```
+
+(Github API References)[https://docs.github.com/en/rest/reference]
