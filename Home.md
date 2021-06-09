@@ -9,4 +9,4 @@ Test that an element exists on the page
 expect { find('#navbarNav') }.to_not raise_error
 ```
 
-(Github API References)[https://docs.github.com/en/rest/reference]
+[Github API References](https://docs.github.com/en/rest/reference)
