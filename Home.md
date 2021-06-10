@@ -12,3 +12,5 @@ expect { find('#navbarNav') }.to_not raise_error
 [Github API References](https://docs.github.com/en/rest/reference)
 
 [Faraday Usage](https://lostisland.github.io/faraday/usage/)
+
+[Faraday Adapters](https://lostisland.github.io/faraday/adapters/)
